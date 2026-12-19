@@ -1,3 +1,4 @@
+# sage.doctest: needs brial
 # Import basic functionality
 r"""
 This module defines an initial ring, and patches the declare_ring to use
@@ -5,7 +6,6 @@ a given context.
 
 EXAMPLES::
 
-    sage: # needs brial
     sage: from sage.rings.polynomial.pbori.frontend import x
     sage: x(0)
     x(0)
@@ -22,7 +22,6 @@ EXAMPLES::
 
 ::
 
-    sage: # needs brial
     sage: from sage.rings.polynomial.pbori.frontend import x, polybori_start
     sage: context = dict(globals())
     sage: polybori_start(context)
