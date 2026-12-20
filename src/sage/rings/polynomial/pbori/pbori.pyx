@@ -157,14 +157,15 @@ Access to the original PolyBoRi interface
 The re-implementation PolyBoRi's native wrapper is available to the
 user too::
 
-    sage: from sage.rings.polynomial.pbori import *
+    sage: from sage.rings.polynomial.pbori.blocks import (
+    ....:     Block,
+    ....:     declare_ring
+    ....: )
+    sage: from sage.rings.polynomial.pbori.pbori import Variable
     sage: declare_ring([Block('x',2),Block('y',3)],globals())
     Boolean PolynomialRing in x0, x1, y0, y1, y2
     sage: r
     Boolean PolynomialRing in x0, x1, y0, y1, y2
-
-::
-
     sage: [Variable(i, r) for i in range(r.ngens())]
     [x(0), x(1), y(0), y(1), y(2)]
 
@@ -6732,7 +6733,7 @@ cdef class GroebnerStrategy:
 
         Still, we have that::
 
-            sage: from sage.rings.polynomial.pbori import groebner_basis
+            sage: from sage.rings.polynomial.pbori.gbcore import groebner_basis
             sage: groebner_basis(gb)
             [1]
         """
@@ -6869,7 +6870,7 @@ cdef class GroebnerStrategy:
             sage: gb.variable_has_value(0)
             False
 
-            sage: from sage.rings.polynomial.pbori import groebner_basis
+            sage: from sage.rings.polynomial.pbori.gbcore import groebner_basis
             sage: g = groebner_basis(gb)
             sage: list(g)
             [a, b + 1, c + 1, d, e + 1, f]
