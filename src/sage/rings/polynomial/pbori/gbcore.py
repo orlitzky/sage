@@ -1,4 +1,7 @@
 # sage.doctest: needs brial
+from sage.features.brial import Brial
+Brial().require()
+
 import contextlib
 from copy import copy
 from inspect import getfullargspec as getargspec

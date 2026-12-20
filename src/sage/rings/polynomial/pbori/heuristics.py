@@ -1,3 +1,6 @@
+from sage.features.brial import Brial
+Brial().require()
+
 from sage.rings.polynomial.pbori.pbori import Polynomial
 from sage.rings.polynomial.pbori.PyPolyBoRi import gauss_on_polys
 

@@ -6,6 +6,9 @@ PolyBoRi
 Created by Michael Brickenstein on 2008-10-31.
 Copyright 2008 The PolyBoRi Team
 """
+from sage.features.brial import Brial
+Brial().require()
+
 import copyreg
 import os
 from zlib import compress, decompress

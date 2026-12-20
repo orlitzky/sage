@@ -65,6 +65,8 @@ AUTHOR:
         sage: [r.variable(idx) for idx in range(6)]
         [a, b, c, d, e, y2]
 """
+from sage.features.brial import Brial
+Brial().require()
 
 import weakref
 

@@ -1,3 +1,6 @@
+from sage.features.brial import Brial
+Brial().require()
+
 import base64 as uu
 import gzip
 import re

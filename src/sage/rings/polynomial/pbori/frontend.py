@@ -32,7 +32,8 @@ EXAMPLES::
     sage: r.variable(0)
     a
 """
-
+from sage.features.brial import Brial
+Brial().require()
 
 from sage.rings.polynomial.pbori.blocks import declare_ring as orig_declare_ring
 from sage.rings.polynomial.pbori.pbori import VariableFactory

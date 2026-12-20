@@ -1,4 +1,7 @@
 # sage.doctest: needs brial
+from sage.features.brial import Brial
+Brial().require()
+
 from pprint import pformat
 from random import Random
 

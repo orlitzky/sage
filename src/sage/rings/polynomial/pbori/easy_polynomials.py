@@ -1,4 +1,7 @@
 # sage.doctest: needs brial
+from sage.features.brial import Brial
+Brial().require()
+
 from sage.rings.polynomial.pbori.interpolate import (
     nf_lex_points,
     variety_lex_leading_terms,

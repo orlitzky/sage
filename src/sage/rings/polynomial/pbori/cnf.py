@@ -1,6 +1,8 @@
 # sage.doctest: needs brial
-from random import Random
+from sage.features.brial import Brial
+Brial().require()
 
+from random import Random
 from sage.rings.polynomial.pbori.pbori import if_then_else as ite, Polynomial
 from sage.rings.polynomial.pbori.statistics import used_vars_set
 

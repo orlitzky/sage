@@ -1,6 +1,8 @@
 # sage.doctest: needs brial
-from itertools import chain, islice
+from sage.features.brial import Brial
+Brial().require()
 
+from itertools import chain, islice
 from sage.rings.polynomial.pbori.pbori import (
     Polynomial,
     Variable,

@@ -1,4 +1,7 @@
 # Copyright (c) 2005-2007 by The PolyBoRi Team
+from sage.features.brial import Brial
+Brial().require()
+
 from random import Random
 from time import process_time as clock
 

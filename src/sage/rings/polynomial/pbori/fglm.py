@@ -1,4 +1,7 @@
 # sage.doctest: needs brial
+from sage.features.brial import Brial
+Brial().require()
+
 from sage.rings.polynomial.pbori.pbori import (
     BooleanPolynomialVector,
     BooleSet,

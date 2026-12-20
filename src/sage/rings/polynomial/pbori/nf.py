@@ -1,4 +1,7 @@
 # sage.doctest: needs brial
+from sage.features.brial import Brial
+Brial().require()
+
 from pathlib import Path
 from warnings import warn
 
