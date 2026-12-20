@@ -7214,7 +7214,8 @@ def interpolate(zero, one):
 
         sage: B = BooleanPolynomialRing(4,"x0,x1,x2,x3")
         sage: x = B.gen
-        sage: from sage.rings.polynomial.pbori.interpolate import *
+        sage: from sage.rings.polynomial.pbori.pbori import interpolate
+        sage: from sage.rings.polynomial.pbori.interpolate import nf_lex_points
         sage: V=(x(0)+x(1)+x(2)+x(3)+1).set()
 
         sage: V
@@ -7279,7 +7280,8 @@ def interpolate_smallest_lex(zero, one):
 
         sage: B = BooleanPolynomialRing(4,"x0,x1,x2,x3")
         sage: x = B.gen
-        sage: from sage.rings.polynomial.pbori.interpolate import *
+        sage: from sage.rings.polynomial.pbori.pbori import interpolate_smallest_lex
+        sage: from sage.rings.polynomial.pbori.interpolate import nf_lex_points
         sage: V=(x(0)+x(1)+x(2)+x(3)+1).set()
 
     We take V = {e0,e1,e2,e3,0}, where ei describes the i-th unit
